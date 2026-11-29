@@ -314,7 +314,7 @@
         {
           "name": "pythia8",
           "outputs": ["pythia8"],
-          "pr_count": 4
+          "pr_count": 0
         },
         {
           "name": "resummino",
