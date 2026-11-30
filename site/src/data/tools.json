@@ -145,10 +145,12 @@
             "root",
             "root-binaries",
             "root-dependencies",
+            "root-openui5",
+            "root-tutorials",
             "root_base",
             "root_cxx_standard"
           ],
-          "pr_count": 8
+          "pr_count": 12
         },
         {
           "name": "rundec",
