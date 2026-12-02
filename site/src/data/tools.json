@@ -17,7 +17,7 @@
         {
           "name": "contur",
           "outputs": ["contur"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "cuttools",
@@ -150,7 +150,7 @@
             "root_base",
             "root_cxx_standard"
           ],
-          "pr_count": 12
+          "pr_count": 14
         },
         {
           "name": "rundec",
@@ -367,7 +367,7 @@
         {
           "name": "apptainer",
           "outputs": ["apptainer"],
-          "pr_count": 1
+          "pr_count": 0
         },
         {
           "name": "ca-policy-lcg",
@@ -382,12 +382,12 @@
         {
           "name": "dirac-grid",
           "outputs": ["dirac-grid", "diraccommon"],
-          "pr_count": 1
+          "pr_count": 0
         },
         {
           "name": "gfal2",
           "outputs": ["gfal2"],
-          "pr_count": 1
+          "pr_count": 0
         },
         {
           "name": "python-gfal2",
@@ -619,7 +619,7 @@
             {
               "name": "remage",
               "outputs": ["remage"],
-              "pr_count": 0
+              "pr_count": 1
             },
             {
               "name": "revertex",
