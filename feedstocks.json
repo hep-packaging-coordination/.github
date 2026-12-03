@@ -125,6 +125,7 @@
     "histoprint",
     "iminuit",
     "mplhep",
+    "numba-stats",
     "particle",
     "pyhepmc",
     "pyhf",

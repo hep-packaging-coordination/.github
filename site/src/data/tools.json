@@ -724,6 +724,11 @@
           "pr_count": 0
         },
         {
+          "name": "numba-stats",
+          "outputs": ["numba-stats"],
+          "pr_count": 0
+        },
+        {
           "name": "particle",
           "outputs": ["particle"],
           "pr_count": 0
