@@ -124,6 +124,7 @@
     "hist",
     "histoprint",
     "iminuit",
+    "jacobi",
     "mplhep",
     "particle",
     "pyhepmc",
