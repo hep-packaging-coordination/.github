@@ -150,7 +150,7 @@
             "root_base",
             "root_cxx_standard"
           ],
-          "pr_count": 14
+          "pr_count": 16
         },
         {
           "name": "rundec",
@@ -619,7 +619,7 @@
             {
               "name": "remage",
               "outputs": ["remage"],
-              "pr_count": 1
+              "pr_count": 0
             },
             {
               "name": "revertex",
@@ -701,7 +701,7 @@
         {
           "name": "hepunits",
           "outputs": ["hepunits"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "hist",
