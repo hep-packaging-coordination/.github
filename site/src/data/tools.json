@@ -719,6 +719,11 @@
           "pr_count": 0
         },
         {
+          "name": "jacobi",
+          "outputs": ["jacobi"],
+          "pr_count": 0
+        },
+        {
           "name": "mplhep",
           "outputs": ["mplhep"],
           "pr_count": 0
