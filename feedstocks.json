@@ -126,6 +126,7 @@
     "iminuit",
     "jacobi",
     "mplhep",
+    "numba-stats",
     "particle",
     "pyhepmc",
     "pyhf",
