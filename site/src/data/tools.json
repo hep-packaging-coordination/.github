@@ -150,7 +150,7 @@
             "root_base",
             "root_cxx_standard"
           ],
-          "pr_count": 16
+          "pr_count": 17
         },
         {
           "name": "rundec",
@@ -554,7 +554,7 @@
             {
               "name": "stare-atlas",
               "outputs": ["stare-atlas"],
-              "pr_count": 1
+              "pr_count": 0
             }
           ]
         },
