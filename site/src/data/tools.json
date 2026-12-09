@@ -336,7 +336,7 @@
         {
           "name": "veccore",
           "outputs": ["veccore"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "vecgeom",
