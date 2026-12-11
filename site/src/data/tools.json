@@ -206,12 +206,12 @@
         {
           "name": "gaudi",
           "outputs": ["gaudi"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "lcg-relax",
           "outputs": ["lcg-relax"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "phlex",
@@ -237,7 +237,7 @@
         {
           "name": "rave",
           "outputs": ["rave"],
-          "pr_count": 1
+          "pr_count": 2
         }
       ],
       "subcategories": null
@@ -291,7 +291,7 @@
         {
           "name": "geant4-python-application",
           "outputs": ["geant4-python-application"],
-          "pr_count": 1
+          "pr_count": 2
         },
         {
           "name": "hepmc2",
@@ -316,7 +316,7 @@
         {
           "name": "pythia8",
           "outputs": ["pythia8"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "resummino",
