@@ -258,7 +258,7 @@
         {
           "name": "delphes",
           "outputs": ["delphes"],
-          "pr_count": 1
+          "pr_count": 0
         },
         {
           "name": "fastjet-contrib",
@@ -291,7 +291,7 @@
         {
           "name": "geant4-python-application",
           "outputs": ["geant4-python-application"],
-          "pr_count": 2
+          "pr_count": 0
         },
         {
           "name": "hepmc2",
@@ -311,12 +311,12 @@
         {
           "name": "mg5amcnlo",
           "outputs": ["mg5amcnlo"],
-          "pr_count": 3
+          "pr_count": 4
         },
         {
           "name": "pythia8",
           "outputs": ["pythia8"],
-          "pr_count": 1
+          "pr_count": 0
         },
         {
           "name": "resummino",
