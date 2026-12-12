@@ -237,7 +237,7 @@
         {
           "name": "rave",
           "outputs": ["rave"],
-          "pr_count": 2
+          "pr_count": 1
         }
       ],
       "subcategories": null
@@ -258,7 +258,7 @@
         {
           "name": "delphes",
           "outputs": ["delphes"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "fastjet-contrib",
@@ -311,7 +311,7 @@
         {
           "name": "mg5amcnlo",
           "outputs": ["mg5amcnlo"],
-          "pr_count": 4
+          "pr_count": 3
         },
         {
           "name": "pythia8",
@@ -619,7 +619,7 @@
             {
               "name": "remage",
               "outputs": ["remage"],
-              "pr_count": 0
+              "pr_count": 1
             },
             {
               "name": "revertex",
