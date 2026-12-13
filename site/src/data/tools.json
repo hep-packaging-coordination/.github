@@ -12,7 +12,7 @@
         {
           "name": "collier",
           "outputs": ["collier", "collier-devel", "collier-static"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "contur",
@@ -32,7 +32,7 @@
         {
           "name": "emela",
           "outputs": ["emela"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "evermore",
@@ -316,7 +316,7 @@
         {
           "name": "pythia8",
           "outputs": ["pythia8"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "resummino",
