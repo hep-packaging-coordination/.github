@@ -150,7 +150,7 @@
             "root_base",
             "root_cxx_standard"
           ],
-          "pr_count": 17
+          "pr_count": 16
         },
         {
           "name": "rundec",
@@ -206,7 +206,7 @@
         {
           "name": "gaudi",
           "outputs": ["gaudi"],
-          "pr_count": 1
+          "pr_count": 2
         },
         {
           "name": "lcg-relax",
@@ -237,7 +237,7 @@
         {
           "name": "rave",
           "outputs": ["rave"],
-          "pr_count": 1
+          "pr_count": 0
         }
       ],
       "subcategories": null
@@ -311,7 +311,7 @@
         {
           "name": "mg5amcnlo",
           "outputs": ["mg5amcnlo"],
-          "pr_count": 4
+          "pr_count": 3
         },
         {
           "name": "pythia8",
