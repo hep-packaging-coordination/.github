@@ -311,7 +311,7 @@
         {
           "name": "mg5amcnlo",
           "outputs": ["mg5amcnlo"],
-          "pr_count": 2
+          "pr_count": 3
         },
         {
           "name": "pythia8",
@@ -829,7 +829,7 @@
         {
           "name": "astyle",
           "outputs": ["astyle"],
-          "pr_count": 1
+          "pr_count": 0
         }
       ],
       "subcategories": null
