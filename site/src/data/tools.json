@@ -150,7 +150,7 @@
             "root_base",
             "root_cxx_standard"
           ],
-          "pr_count": 16
+          "pr_count": 15
         },
         {
           "name": "rundec",
@@ -529,7 +529,7 @@
             {
               "name": "module-qc-data-tools",
               "outputs": ["module-qc-data-tools"],
-              "pr_count": 0
+              "pr_count": 1
             },
             {
               "name": "module-qc-database-tools",
