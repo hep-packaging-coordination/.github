@@ -226,7 +226,7 @@
       "feedstocks": [
         {
           "name": "acts",
-          "outputs": ["acts-core"],
+          "outputs": ["acts-core", "acts-plugin-root"],
           "pr_count": 5
         },
         {
@@ -336,7 +336,7 @@
         {
           "name": "veccore",
           "outputs": ["veccore"],
-          "pr_count": 1
+          "pr_count": 0
         },
         {
           "name": "vecgeom",
