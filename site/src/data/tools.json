@@ -57,7 +57,7 @@
         {
           "name": "hammer",
           "outputs": ["hammer"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "higgstools",
@@ -150,7 +150,7 @@
             "root_base",
             "root_cxx_standard"
           ],
-          "pr_count": 2
+          "pr_count": 3
         },
         {
           "name": "rundec",
@@ -211,7 +211,7 @@
         {
           "name": "lcg-relax",
           "outputs": ["lcg-relax"],
-          "pr_count": 1
+          "pr_count": 2
         },
         {
           "name": "phlex",
@@ -237,7 +237,7 @@
         {
           "name": "rave",
           "outputs": ["rave"],
-          "pr_count": 0
+          "pr_count": 1
         }
       ],
       "subcategories": null
@@ -258,7 +258,7 @@
         {
           "name": "delphes",
           "outputs": ["delphes"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "fastjet-contrib",
@@ -351,7 +351,7 @@
         {
           "name": "vmc",
           "outputs": ["vmc"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "yoda",
@@ -424,12 +424,12 @@
         {
           "name": "pyhs3",
           "outputs": ["pyhs3"],
-          "pr_count": 1
+          "pr_count": 0
         },
         {
           "name": "roounfold",
           "outputs": ["roounfold"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "spey",
@@ -509,12 +509,12 @@
             {
               "name": "fastframes",
               "outputs": ["fastframes"],
-              "pr_count": 0
+              "pr_count": 1
             },
             {
               "name": "histfitter",
               "outputs": ["histfitter"],
-              "pr_count": 0
+              "pr_count": 1
             },
             {
               "name": "itkdb",
