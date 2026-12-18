@@ -227,7 +227,7 @@
         {
           "name": "acts",
           "outputs": ["acts-core", "acts-plugin-root"],
-          "pr_count": 5
+          "pr_count": 3
         },
         {
           "name": "millepede",
@@ -424,7 +424,7 @@
         {
           "name": "pyhs3",
           "outputs": ["pyhs3"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "roounfold",
