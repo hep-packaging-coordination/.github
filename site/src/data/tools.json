@@ -150,7 +150,7 @@
             "root_base",
             "root_cxx_standard"
           ],
-          "pr_count": 3
+          "pr_count": 2
         },
         {
           "name": "rundec",
@@ -160,7 +160,7 @@
         {
           "name": "scirooplot",
           "outputs": ["scirooplot"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "siscone",
@@ -175,7 +175,7 @@
         {
           "name": "smodels",
           "outputs": ["smodels"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "softsusy",
@@ -211,12 +211,12 @@
         {
           "name": "lcg-relax",
           "outputs": ["lcg-relax"],
-          "pr_count": 2
+          "pr_count": 1
         },
         {
           "name": "phlex",
           "outputs": ["phlex"],
-          "pr_count": 0
+          "pr_count": 1
         }
       ],
       "subcategories": null
@@ -258,7 +258,7 @@
         {
           "name": "delphes",
           "outputs": ["delphes"],
-          "pr_count": 1
+          "pr_count": 2
         },
         {
           "name": "fastjet-contrib",
@@ -316,7 +316,7 @@
         {
           "name": "pythia8",
           "outputs": ["pythia8"],
-          "pr_count": 1
+          "pr_count": 0
         },
         {
           "name": "resummino",
@@ -484,7 +484,7 @@
             {
               "name": "cms-combine",
               "outputs": ["cms-combine"],
-              "pr_count": 0
+              "pr_count": 1
             },
             {
               "name": "dasgoclient",
@@ -509,7 +509,7 @@
             {
               "name": "fastframes",
               "outputs": ["fastframes"],
-              "pr_count": 1
+              "pr_count": 0
             },
             {
               "name": "histfitter",
