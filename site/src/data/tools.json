@@ -57,7 +57,7 @@
         {
           "name": "hammer",
           "outputs": ["hammer"],
-          "pr_count": 1
+          "pr_count": 0
         },
         {
           "name": "higgstools",
@@ -150,7 +150,7 @@
             "root_base",
             "root_cxx_standard"
           ],
-          "pr_count": 2
+          "pr_count": 5
         },
         {
           "name": "rundec",
@@ -160,7 +160,7 @@
         {
           "name": "scirooplot",
           "outputs": ["scirooplot"],
-          "pr_count": 1
+          "pr_count": 0
         },
         {
           "name": "siscone",
@@ -377,7 +377,7 @@
         {
           "name": "davix",
           "outputs": ["davix"],
-          "pr_count": 1
+          "pr_count": 0
         },
         {
           "name": "dirac-grid",
