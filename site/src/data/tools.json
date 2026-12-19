@@ -150,7 +150,7 @@
             "root_base",
             "root_cxx_standard"
           ],
-          "pr_count": 2
+          "pr_count": 5
         },
         {
           "name": "rundec",
@@ -227,7 +227,7 @@
         {
           "name": "acts",
           "outputs": ["acts-core", "acts-plugin-root"],
-          "pr_count": 3
+          "pr_count": 4
         },
         {
           "name": "millepede",
@@ -387,7 +387,7 @@
         {
           "name": "gfal2",
           "outputs": ["gfal2"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "python-gfal2",
