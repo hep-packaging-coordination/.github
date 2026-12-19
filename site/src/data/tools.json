@@ -150,7 +150,7 @@
             "root_base",
             "root_cxx_standard"
           ],
-          "pr_count": 5
+          "pr_count": 2
         },
         {
           "name": "rundec",
@@ -175,7 +175,7 @@
         {
           "name": "smodels",
           "outputs": ["smodels"],
-          "pr_count": 1
+          "pr_count": 0
         },
         {
           "name": "softsusy",
@@ -216,7 +216,7 @@
         {
           "name": "phlex",
           "outputs": ["phlex"],
-          "pr_count": 1
+          "pr_count": 0
         }
       ],
       "subcategories": null
@@ -776,7 +776,7 @@
         {
           "name": "uproot-browser",
           "outputs": ["uproot-browser"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "vector",
