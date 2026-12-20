@@ -387,7 +387,7 @@
         {
           "name": "gfal2",
           "outputs": ["gfal2"],
-          "pr_count": 1
+          "pr_count": 0
         },
         {
           "name": "python-gfal2",
