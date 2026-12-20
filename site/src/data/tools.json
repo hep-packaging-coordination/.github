@@ -469,7 +469,7 @@
             {
               "name": "lhcbdirac",
               "outputs": ["lhcbdirac"],
-              "pr_count": 4
+              "pr_count": 1
             },
             {
               "name": "lhcbdirac-config",
@@ -656,7 +656,7 @@
         {
           "name": "boost-histogram",
           "outputs": ["boost-histogram"],
-          "pr_count": 1
+          "pr_count": 0
         },
         {
           "name": "cabinetry",
