@@ -150,7 +150,7 @@
             "root_base",
             "root_cxx_standard"
           ],
-          "pr_count": 3
+          "pr_count": 2
         },
         {
           "name": "rundec",
@@ -226,7 +226,7 @@
       "feedstocks": [
         {
           "name": "acts",
-          "outputs": ["acts-core", "acts-plugin-root"],
+          "outputs": ["acts-core", "acts-plugin-geomodel", "acts-plugin-root"],
           "pr_count": 4
         },
         {
