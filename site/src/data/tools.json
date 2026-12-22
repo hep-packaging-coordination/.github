@@ -216,7 +216,7 @@
         {
           "name": "phlex",
           "outputs": ["phlex"],
-          "pr_count": 0
+          "pr_count": 1
         }
       ],
       "subcategories": null
@@ -227,7 +227,7 @@
         {
           "name": "acts",
           "outputs": ["acts-core", "acts-plugin-geomodel", "acts-plugin-root"],
-          "pr_count": 3
+          "pr_count": 1
         },
         {
           "name": "millepede",
@@ -326,7 +326,7 @@
         {
           "name": "sherpa",
           "outputs": ["sherpa"],
-          "pr_count": 1
+          "pr_count": 2
         },
         {
           "name": "thepeg",
@@ -346,7 +346,7 @@
         {
           "name": "vgm",
           "outputs": ["vgm"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "vmc",
@@ -619,7 +619,7 @@
             {
               "name": "remage",
               "outputs": ["remage"],
-              "pr_count": 1
+              "pr_count": 2
             },
             {
               "name": "revertex",
