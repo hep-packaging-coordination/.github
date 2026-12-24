@@ -311,7 +311,7 @@
         {
           "name": "mg5amcnlo",
           "outputs": ["mg5amcnlo"],
-          "pr_count": 3
+          "pr_count": 4
         },
         {
           "name": "pythia8",
@@ -646,7 +646,7 @@
         {
           "name": "awkward",
           "outputs": ["awkward", "awkward-numba"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "awkward-cpp",
