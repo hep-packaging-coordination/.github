@@ -5,6 +5,16 @@
       "name": "Analysis",
       "feedstocks": [
         {
+          "name": "aida",
+          "outputs": ["aida"],
+          "pr_count": 0
+        },
+        {
+          "name": "bayesian-analysis-toolkit",
+          "outputs": ["bayesian-analysis-toolkit"],
+          "pr_count": 0
+        },
+        {
           "name": "calchep",
           "outputs": ["calchep", "calchep-gui"],
           "pr_count": 0
@@ -60,6 +70,11 @@
           "pr_count": 0
         },
         {
+          "name": "heppdt",
+          "outputs": ["heppdt"],
+          "pr_count": 0
+        },
+        {
           "name": "higgstools",
           "outputs": ["higgstools", "libhiggstools", "libhiggstools-devel"],
           "pr_count": 0
@@ -67,6 +82,11 @@
         {
           "name": "iregi",
           "outputs": ["iregi-static"],
+          "pr_count": 0
+        },
+        {
+          "name": "klfitter",
+          "outputs": ["klfitter"],
           "pr_count": 0
         },
         {
@@ -98,6 +118,11 @@
           "name": "oneloop",
           "outputs": ["oneloop", "oneloop-static"],
           "pr_count": 1
+        },
+        {
+          "name": "pdg",
+          "outputs": ["pdg"],
+          "pr_count": 0
         },
         {
           "name": "pineappl",
@@ -217,6 +242,11 @@
           "name": "phlex",
           "outputs": ["phlex"],
           "pr_count": 0
+        },
+        {
+          "name": "prmon",
+          "outputs": ["prmon"],
+          "pr_count": 0
         }
       ],
       "subcategories": null
@@ -251,13 +281,28 @@
           "pr_count": 0
         },
         {
+          "name": "clhep",
+          "outputs": ["clhep"],
+          "pr_count": 0
+        },
+        {
           "name": "cry",
           "outputs": ["cry"],
           "pr_count": 1
         },
         {
+          "name": "dd4hep",
+          "outputs": ["dd4hep"],
+          "pr_count": 0
+        },
+        {
           "name": "delphes",
           "outputs": ["delphes"],
+          "pr_count": 0
+        },
+        {
+          "name": "evtgen",
+          "outputs": ["evtgen"],
           "pr_count": 0
         },
         {
@@ -306,7 +351,7 @@
         {
           "name": "herwig",
           "outputs": ["herwig"],
-          "pr_count": 0
+          "pr_count": 2
         },
         {
           "name": "mg5amcnlo",
@@ -314,8 +359,28 @@
           "pr_count": 4
         },
         {
+          "name": "phasespace",
+          "outputs": ["phasespace"],
+          "pr_count": 0
+        },
+        {
+          "name": "photos",
+          "outputs": ["photos"],
+          "pr_count": 0
+        },
+        {
+          "name": "pyg4ometry",
+          "outputs": ["pyg4ometry"],
+          "pr_count": 0
+        },
+        {
           "name": "pythia8",
           "outputs": ["pythia8"],
+          "pr_count": 0
+        },
+        {
+          "name": "rapidsim",
+          "outputs": ["rapidsim"],
           "pr_count": 0
         },
         {
@@ -329,9 +394,14 @@
           "pr_count": 2
         },
         {
+          "name": "tauloa",
+          "outputs": ["tauloa"],
+          "pr_count": 0
+        },
+        {
           "name": "thepeg",
           "outputs": ["thepeg"],
-          "pr_count": 2
+          "pr_count": 1
         },
         {
           "name": "veccore",
@@ -375,8 +445,23 @@
           "pr_count": 0
         },
         {
+          "name": "cgsi-gsoap",
+          "outputs": ["cgsi-gsoap"],
+          "pr_count": 0
+        },
+        {
+          "name": "cvmfs",
+          "outputs": ["libcvmfs"],
+          "pr_count": 0
+        },
+        {
           "name": "davix",
           "outputs": ["davix"],
+          "pr_count": 0
+        },
+        {
+          "name": "dcap",
+          "outputs": ["dcap"],
           "pr_count": 0
         },
         {
@@ -385,8 +470,60 @@
           "pr_count": 0
         },
         {
+          "name": "diraccfg",
+          "outputs": ["diraccfg"],
+          "pr_count": 0
+        },
+        {
+          "name": "diracx",
+          "outputs": [
+            "diraccommon",
+            "diracx",
+            "diracx-api",
+            "diracx-cli",
+            "diracx-client",
+            "diracx-core",
+            "diracx-db",
+            "diracx-logic",
+            "diracx-routers",
+            "diracx-tasks",
+            "diracx-testing"
+          ],
+          "pr_count": 0
+        },
+        {
+          "name": "fts-rest",
+          "outputs": ["fts-rest", "fts3"],
+          "pr_count": 0
+        },
+        {
+          "name": "gct",
+          "outputs": ["gct"],
+          "pr_count": 0
+        },
+        {
           "name": "gfal2",
           "outputs": ["gfal2"],
+          "pr_count": 0
+        },
+        {
+          "name": "gfal2-util",
+          "outputs": ["gfal2-util"],
+          "pr_count": 0
+        },
+        {
+          "name": "myproxy",
+          "outputs": ["myproxy"],
+          "pr_count": 0
+        },
+        {
+          "name": "nordugrid-arc",
+          "outputs": ["nordugrid-arc"],
+          "pr_count": 0
+        },
+        {
+          "name": "python-cvmfsutils",
+          "outputs": ["python-cvmfsutils"],
           "pr_count": 0
         },
         {
@@ -397,6 +534,16 @@
         {
           "name": "rucio-mcp",
           "outputs": ["rucio-mcp"],
+          "pr_count": 0
+        },
+        {
+          "name": "scitokens-cpp",
+          "outputs": ["scitokens-cpp"],
+          "pr_count": 0
+        },
+        {
+          "name": "srm-ifce",
+          "outputs": ["srm-ifce"],
           "pr_count": 0
         },
         {
@@ -421,6 +568,11 @@
     {
       "name": "Statistical Modeling",
       "feedstocks": [
+        {
+          "name": "goofit-split",
+          "outputs": ["goofit", "goofit-proc"],
+          "pr_count": 1
+        },
         {
           "name": "pyhs3",
           "outputs": ["pyhs3"],
@@ -457,13 +609,63 @@
           "name": "LHCb",
           "feedstocks": [
             {
+              "name": "lb-nightly-configuration",
+              "outputs": ["lb-nightly-configuration"],
+              "pr_count": 0
+            },
+            {
+              "name": "lbapcommon",
+              "outputs": ["lbapcommon"],
+              "pr_count": 0
+            },
+            {
+              "name": "lbaplocal",
+              "outputs": ["lbaplocal"],
+              "pr_count": 0
+            },
+            {
+              "name": "lbcondawrappers",
+              "outputs": ["lbcondawrappers"],
+              "pr_count": 0
+            },
+            {
+              "name": "lbcta",
+              "outputs": ["lbcta"],
+              "pr_count": 0
+            },
+            {
+              "name": "lbdevtools",
+              "outputs": ["lbdevtools"],
+              "pr_count": 0
+            },
+            {
+              "name": "lbdiracwrappers",
+              "outputs": ["lbdiracwrappers"],
+              "pr_count": 0
+            },
+            {
               "name": "lbenv",
               "outputs": ["lbenv"],
               "pr_count": 0
             },
             {
+              "name": "lbexec",
+              "outputs": ["lbexec"],
+              "pr_count": 0
+            },
+            {
               "name": "lbplatformutils",
               "outputs": ["lbplatformutils"],
+              "pr_count": 0
+            },
+            {
+              "name": "lbprodrun",
+              "outputs": ["lbprodrun"],
+              "pr_count": 0
+            },
+            {
+              "name": "lhcb-simpletools",
+              "outputs": ["lhcb-simpletools"],
               "pr_count": 0
             },
             {
@@ -475,6 +677,21 @@
               "name": "lhcbdirac-config",
               "outputs": ["lhcbdirac-config"],
               "pr_count": 1
+            },
+            {
+              "name": "lhcbstyle",
+              "outputs": ["lhcbstyle"],
+              "pr_count": 0
+            },
+            {
+              "name": "pidcalib2",
+              "outputs": ["pidcalib2"],
+              "pr_count": 0
+            },
+            {
+              "name": "pidgen2",
+              "outputs": ["pidgen2"],
+              "pr_count": 0
             }
           ]
         },
@@ -803,6 +1020,11 @@
         {
           "name": "fastbdt",
           "outputs": ["fastbdt", "fastbdt-double-weight"],
+          "pr_count": 0
+        },
+        {
+          "name": "hep_ml",
+          "outputs": ["hep_ml"],
           "pr_count": 0
         },
         {
