@@ -948,7 +948,7 @@
         {
           "name": "numba-stats",
           "outputs": ["numba-stats"],
-          "pr_count": 0
+          "pr_count": 1
         },
         {
           "name": "particle",
