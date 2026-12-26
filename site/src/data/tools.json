@@ -534,7 +534,7 @@
         {
           "name": "rucio-mcp",
           "outputs": ["rucio-mcp"],
-          "pr_count": 0
+          "pr_count": 2
         },
         {
           "name": "scitokens-cpp",
@@ -836,7 +836,7 @@
             {
               "name": "remage",
               "outputs": ["remage"],
-              "pr_count": 1
+              "pr_count": 0
             },
             {
               "name": "revertex",
