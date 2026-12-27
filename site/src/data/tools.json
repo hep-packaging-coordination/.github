@@ -534,7 +534,7 @@
         {
           "name": "rucio-mcp",
           "outputs": ["rucio-mcp"],
-          "pr_count": 2
+          "pr_count": 0
         },
         {
           "name": "scitokens-cpp",
