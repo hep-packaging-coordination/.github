@@ -41,8 +41,8 @@
         },
         {
           "name": "emela",
-          "outputs": ["emela"],
-          "pr_count": 1
+          "outputs": ["emela", "emela-grids"],
+          "pr_count": 0
         },
         {
           "name": "evermore",
@@ -356,7 +356,7 @@
         {
           "name": "mg5amcnlo",
           "outputs": ["mg5amcnlo"],
-          "pr_count": 4
+          "pr_count": 2
         },
         {
           "name": "phasespace",
